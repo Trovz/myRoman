@@ -1,6 +1,6 @@
 [markdown.html](https://github.com/user-attachments/files/27401518/markdown.html)
 <h3>Hi there 👋, I'm <a href="http://example.net/">Roman Agna</a></h3>
-<h2>I'm a 2nd Year Information Technology Student at Central Bicol State University of Agriculture-Sipocot</h2>
+<h2>I'm a 3rd Year Information Technology Student at Central Bicol State University of Agriculture-Sipocot</h2>
 <ul>
 <li>🔭 I’m currently working on [Project Name]</li>
 <li>🌱 I’m currently learning Android Development and basic Networking</li>
